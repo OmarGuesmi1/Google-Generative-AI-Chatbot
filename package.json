@@ -1,0 +1,27 @@
+{
+  "name": "google-generative-ai-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OmarGuesmi1/Google-Generative-AI-Chatbot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OmarGuesmi1/Google-Generative-AI-Chatbot/issues"
+  },
+  "homepage": "https://github.com/OmarGuesmi1/Google-Generative-AI-Chatbot#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^2.7.0"
+  }
+}
